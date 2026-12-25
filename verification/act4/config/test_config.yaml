@@ -1,0 +1,8 @@
+name: rv32i-5stage
+compiler_exe: riscv-none-elf-gcc          # GCC >= 15 on PATH (ACT4 requirement)
+objdump_exe: riscv-none-elf-objdump
+ref_model_exe: sail_riscv_sim             # Sail 0.16 on PATH
+udb_config: rv32i-5stage.yaml
+linker_script: link.ld
+dut_include_dir: .
+include_priv_tests: False                 # no Zicsr / M-mode CSRs

@@ -1,0 +1,4 @@
+bug1_store_data_not_forwarded: 2 of 2 seeds caught the bug
+bug2_lui_forwarded_wrong: 2 of 2 seeds caught the bug
+bug3_jalr_rs1_not_forwarded: 2 of 2 seeds caught the bug
+bug4_lbu_sign_extends: 2 of 2 seeds caught the bug

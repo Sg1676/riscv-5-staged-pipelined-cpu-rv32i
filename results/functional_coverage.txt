@@ -1,0 +1,93 @@
+Seeds: 1000   instructions executed (Sail): 7,679,167
+
+== Instruction coverage (executions) ==
+  lui       328,403
+  auipc     474,907
+  jal       218,835
+  jalr      416,122
+  beq        41,926
+  bne       312,775
+  blt        41,900
+  bge        42,085
+  bltu       42,024
+  bgeu       42,191
+  lb        176,454
+  lh        153,265
+  lw        416,768
+  lbu       175,282
+  lhu       153,424
+  sb        186,210
+  sh        188,632
+  sw        534,002
+  addi    1,363,153
+  slti      184,826
+  sltiu     183,582
+  xori      183,361
+  ori       183,177
+  andi      184,304
+  slli       73,282
+  srli       73,137
+  srai       72,904
+  add       105,815
+  sub       106,444
+  sll       107,289
+  slt       106,484
+  sltu      106,827
+  xor       106,183
+  srl       106,520
+  sra       105,757
+  or        106,154
+  and       107,416
+  fence     167,347
+  -> 38/38 RV32I instructions hit
+
+== Hazard coverage: producer -> consumer @ distance (1 = back-to-back) ==
+    alu -> alu_rs1     209,620 149,014 130,990
+    alu -> alu_rs2      81,513  89,513  67,517
+    alu -> load_addr    29,043  14,307  14,468
+    alu -> store_addr   17,225   9,585   9,199
+    alu -> store_data  308,094  58,129  38,793
+    alu -> branch_rs1  297,351  20,434  16,336
+    alu -> branch_rs2   26,835  20,736  16,185
+    alu -> jalr_base   175,544  12,167  12,447
+   load -> alu_rs1     306,440  66,071  51,298
+   load -> alu_rs2      89,590  37,631  28,688
+   load -> load_addr    28,455  14,383  14,258
+   load -> store_addr   59,627  29,815  29,863
+   load -> store_data   15,318  18,630  15,216
+   load -> branch_rs1    7,872   9,380   6,878
+   load -> branch_rs2    7,811   9,437   6,661
+   load -> jalr_base    24,798  12,315  12,432
+    lui -> alu_rs1     108,901  12,000  11,278
+    lui -> alu_rs2       4,605   6,691   6,543
+    lui -> load_addr    28,691  14,630  14,744
+    lui -> store_addr   15,682   7,949   7,798
+    lui -> store_data    3,165   3,402   3,330
+    lui -> branch_rs1    1,552   1,647   1,609
+    lui -> branch_rs2    1,624   1,682   1,578
+    lui -> jalr_base    11,752   5,745   5,505
+  auipc -> alu_rs1     263,456  11,530  11,184
+  auipc -> alu_rs2       4,417   6,341   6,151
+  auipc -> load_addr    28,618  14,269  14,225
+  auipc -> store_addr   15,534   8,167   7,794
+  auipc -> store_data    3,055   3,219   3,257
+  auipc -> branch_rs1    1,491   1,574   1,490
+  auipc -> branch_rs2    1,635   1,695   1,485
+  auipc -> jalr_base    12,078   6,113   6,261
+    jal -> alu_rs1      11,742  10,106   9,635
+    jal -> alu_rs2       5,588   6,196   5,558
+    jal -> load_addr    12,435   6,179   6,259
+    jal -> store_addr      n/a     n/a     n/a
+    jal -> store_data    3,033   2,803   2,579
+    jal -> branch_rs1    2,089   1,702   1,405
+    jal -> branch_rs2    2,024   1,692   1,512
+    jal -> jalr_base    10,442   7,468   6,994
+   jalr -> alu_rs1      24,741  20,405  18,539
+   jalr -> alu_rs2      11,819  12,439  10,491
+   jalr -> load_addr    12,489   6,071   6,100
+   jalr -> store_addr      n/a     n/a     n/a
+   jalr -> store_data    6,553   5,586   5,163
+   jalr -> branch_rs1    4,607   3,229   2,812
+   jalr -> branch_rs2    4,525   3,238   2,762
+   jalr -> jalr_base    25,067  12,124  12,149
+  -> 138/138 bins hit

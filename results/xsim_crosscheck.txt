@@ -1,0 +1,18 @@
+Vivado 2025.1 xsim vs Verilator 5.020 (verification/xsim/run_xsim.ps1)
+
+Test       xsim                     Verilator                Match
+I-add-00   RESULT PASS cycles=4616  RESULT PASS cycles=4616  True
+I-lui-00   RESULT PASS cycles=662   RESULT PASS cycles=662   True
+I-jalr-00  RESULT PASS cycles=4175  RESULT PASS cycles=4175  True
+I-sb-00    RESULT PASS cycles=2810  RESULT PASS cycles=2810  True
+I-beq-00   RESULT PASS cycles=5023  RESULT PASS cycles=5023  True
+
+Dhrystone      xsim measured cycles   Verilator measured cycles   memory dump
+gcc13.2.0-O2   801025                 801025                      identical (0 mismatches)
+gcc13.2.0-O3   792025                 792025                      identical (0 mismatches)
+gcc15.2.0-O2   779016                 779016                      identical (0 mismatches)
+gcc15.2.0-O3   770016                 770016                      identical (0 mismatches)
+(12 stack words hold registers that were never written: X in xsim, 0 in Verilator; counted as equal.)
+
+DOTPROD unit test (verification/dotprod/run_dotprod_unit_xsim.ps1):
+UNIT_RESULT checks=265536 errors=0

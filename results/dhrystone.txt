@@ -1,0 +1,5 @@
+COMPILER                     OPT  CYC_MEASURED  CYC_PER_RUN  DMIPS/MHz RESULTS
+riscv64-unknown-elf-gcc 13.2.0 O2         801025        801.0      0.711 ALL_CORRECT
+riscv64-unknown-elf-gcc 13.2.0 O3         792025        792.0      0.719 ALL_CORRECT
+riscv-none-elf-gcc 15.2.0    O2         779016        779.0      0.731 ALL_CORRECT
+riscv-none-elf-gcc 15.2.0    O3         770016        770.0      0.739 ALL_CORRECT

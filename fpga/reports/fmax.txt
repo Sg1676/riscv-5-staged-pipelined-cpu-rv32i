@@ -1,0 +1,1 @@
+part=xc7z020clg400-1 period_ns=14.5 wns_ns=0.515 fmax_mhz=71.51

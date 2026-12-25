@@ -1,0 +1,11 @@
+DOTPROD programs on coverage build:      20 RESULT PASS
+  lines with all attached points covered : 95.5%  (276/289)
+See lines with '%00' in annotated
+RTL lines never executed (testbench and harness memories excluded):
+  alu_control.sv:120:%000000                     default: ;
+  alu_control.sv:124:%000000             default: ;
+  exu.sv:123:%000000             default: alu_result = adder_result;
+  logic_unit.sv:13:%000000     default y=a&b;
+  shifter_unit.sv:27:%000000     3'b011: y=ror;
+  shifter_unit.sv:28:%000000     3'b100: y=rol;
+  shifter_unit.sv:29:%000000     default y=ls;

@@ -1,0 +1,10 @@
+build/
+.Xil/
+*.jou
+*.pb
+vivado*.log
+webtalk*
+usage_statistics*
+clockInfo.txt
+dfx_runtime.txt
+__pycache__/
