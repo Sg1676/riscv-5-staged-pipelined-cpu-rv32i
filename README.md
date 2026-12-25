@@ -22,19 +22,7 @@ Xilinx 7-series FPGAs.
 
 ## Microarchitecture
 
-```
-        IF                ID                      EX                        MEM              WB
-  +-----------+    +---------------+    +-----------------------+    +--------------+   +-----------+
-  | PC        |    | decode (cd)   |    | operand forwarding    |    | data memory  |   | write-back|
-  | instr mem |--->| immgen        |--->| exu: adder / logic /  |--->| byte/half/   |-->| mux       |
-  |           |    | register file |    |   shift / compare /   |    | word + sign/ |   | (ALU/load/|
-  |           |    | (WB bypass)   |    |   DOTPROD             |    | zero extend  |   |  PC+4/LUI)|
-  +-----------+    +---------------+    | branch unit, targets  |    +--------------+   +-----------+
-        ^      IF/ID      |       ID/EX +-----------+-----------+  EX/MEM          MEM/WB    |
-        |                 |                         |                                        |
-        +--- next PC: PC+4 / branch / JAL / JALR ---+     forwarding: EX/MEM -> EX, MEM/WB -> EX,
-             (stall: hold PC and IF/ID)                               WB -> ID (register-file bypass)
-```
+![5-stage pipeline datapath](docs/pipeline.svg)
 
 * **Hazards.** Data hazards are resolved by forwarding from EX/MEM and MEM/WB into EX, plus a
   write-back bypass in ID, so back-to-back dependent instructions run without stalls. A load
