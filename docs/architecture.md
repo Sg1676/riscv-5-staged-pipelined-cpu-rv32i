@@ -86,7 +86,7 @@ Vivado 2025.1, out-of-context, xc7z020clg400-1 (`fpga/fmax/fmax.tcl`):
 |---|---|
 | Timing | met at 14.5 ns, WNS +0.515 ns |
 | Critical path | 13.985 ns: MEM/WB rd -> forwarding compare/mux -> Kogge-Stone adder -> EX/MEM (18 logic levels, ~70 % routing) |
-| Fmax | **71.5 MHz** |
+| Fmax | **69 MHz** (timing met; 71.5 MHz from slack is an estimate) |
 | Resources | 1,552 LUTs (108 as distributed RAM), 564 flip-flops, 38 F7 muxes, 0 DSP |
 
 Since `datapath_top` has no outputs, the Fmax flow uses `fpga/fmax/datapath_top_fmax.sv`. That copy
