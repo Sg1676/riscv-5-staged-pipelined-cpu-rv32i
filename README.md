@@ -16,7 +16,7 @@ Xilinx 7-series FPGAs.
 | Formal | **44 / 44** riscv-formal checks (all 37 RV32I instruction checks + register, PC, uniqueness, causality, liveness) |
 | Coverage | 38/38 instructions, 138/138 pipeline-hazard combinations, 100 % of reachable RTL lines |
 | Performance | **0.71 DMIPS/MHz** (Dhrystone 2.1, GCC 13.2 -O2) |
-| FPGA | **~71.5 MHz** on xc7z020 (PYNQ-Z2): 1,552 LUTs, 564 FFs, 0 DSP |
+| FPGA | **69 MHz** (timing met) on xc7z020 (PYNQ-Z2): 1,552 LUTs, 564 FFs, 0 DSP |
 
 ---
 
@@ -78,7 +78,7 @@ Methods, depths, assumptions and the bugs found during verification:
 
 Dhrystone 2.1, 1,000 runs, `-march=rv32i` (multiply/divide in software), all final values checked.
 FPGA (Vivado 2025.1, out-of-context, xc7z020clg400-1): timing met at 14.5 ns with +0.515 ns slack,
-critical path 13.985 ns (**71.5 MHz**), i.e. about **51 DMIPS**. The critical path is the EX stage:
+critical path 13.985 ns, i.e. about **49 DMIPS** at 69 MHz. The critical path is the EX stage:
 forwarding mux -> Kogge-Stone adder -> EX/MEM register.
 
 ## Repository layout
